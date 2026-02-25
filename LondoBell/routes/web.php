@@ -4,7 +4,7 @@ use App\Http\Controllers\EmployeeController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    return view('welcome');
+    return redirect()->route('employees.index');
 });
 
 Route::get('/employees', [EmployeeController::class, 'index'])->name('employees.index');
